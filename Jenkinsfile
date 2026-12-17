@@ -54,7 +54,7 @@ stage('SonarQube Analysis') {
         echo 'Running Second IA SonarQube analysis'
 
         withSonarQubeEnv('SonarQube') {
-            bat 'mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar -Dsonar.projectKey=second-ia -Dsonar.projectName="Second IA"'
+            bat 'mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar -Dsonar.projectKey=Second-IA -Dsonar.projectName="Second IA"'
         }
     }
 }
